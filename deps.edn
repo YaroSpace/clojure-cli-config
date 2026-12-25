@@ -846,9 +846,9 @@
    :replace-paths []
    :exec-fn   clojure-mcp.main/start-mcp-server},
   :yaro
-  {:extra-deps {org.clojure/tools.namespace {:mvn/version "1.5.0"},
+  {:extra-deps {org.clojure/tools.namespace {:mvn/version "1.5.1"},
                 environ/environ {:mvn/version "1.2.0"}, ;; for utwig-spec
-                org.clj-commons/pretty {:mvn/version "3.6.7"},
+                org.clj-commons/pretty {:mvn/version "3.11.1"},
                 ; dev.weavejester/hashp {:mvn/version "0.5.1"},
                 ; org.clojars.abhinav/snitch {:mvn/version "0.1.16"}
                 },
