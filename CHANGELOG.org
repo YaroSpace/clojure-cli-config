@@ -1,8 +1,193 @@
 #+TITLE: Changelog
 
 * Unreleased
+
+* 2026-09-28
+** Added
+   - build(make): 🔧 add docs to phony to stop check on directory
+   - build(zensical): 💄 clojure icon for site and repo in theme
+   - build(zensical): 💄 add icon to each page
+   - build(zensical): 💄 disable navigation tabs to show pages in left nav
+
 ** Updated
-- dev: cljstyle & clj-kondo updates in quality-checks
+   - ci(github): 🔧 update DeLaGuardo/setup-clojure to 13.7.0
+   - chore(aliases): ⬆️ update library versions using `make dependencies-update`
+
+   | :name                           | :current | :latest |
+   |---------------------------------|----------|---------|
+   | clj-commons/clj-yaml            | 1.0.29   | 1.0.30  |
+   | com.h2database/h2               | 2.5.250  | 2.5.252 |
+   | dev.weavejester/cljfmt          | 0.16.5   | 0.16.6  |
+   | io.github.seancorfield/deps-new | v0.13.0  | v0.14.1 |
+   | org.clojure/tools.trace         | 0.9.0    | 0.9.1   |
+   | org.slf4j/slf4j-nop             | 2.0.19   | 2.0.20  |
+
+
+* 2026-09-06
+** Updated
+
+   - ci(github): 🔧 update git ignore and attributes config
+   - docs(aliases): ✏️ add from readme and reorganise into sections
+   - build(docs): 🔧 create basic zensical docs config
+   - ci(github): 🔧 update megalinter workflow and configs to latest Practicalli setup
+   - ci(github): 🔧 use practicalli custom megalinter flavor for clojure
+   - ci(github): 🔧 use current major version of renovate action
+   - chore(aliases): update library versions using `make dependencies-update`
+
+   | :file                                 | :name               | :current   | :latest    |
+   |---------------------------------------|---------------------|------------|------------|
+   | .github/workflows/quality-checks.yaml | clj-kondo/clj-kondo | 2026.08.03 | 2026.08.04 |
+
+   - chore(dependency): 🔧 monthly library dependency update
+
+   | com.github.flow-storm/flow-storm-dbg | 4.7.0    | 4.8.1   |
+   | com.h2database/h2                    | 2.4.240  | 2.5.250 |
+   | djblue/portal                        | 0.67.1   | 0.67.2  |
+   | org.slf4j/slf4j-nop                  | 2.0.18   | 2.0.19  |
+
+* 2026-08-03
+** Updated
+   - ci(workflows): monthly update to latest action versions
+   - chore(aliases): update library versions using `make dependencies-update`
+
+   | :name                                  | :current   | :latest    |
+   |----------------------------------------|------------|------------|
+   | cider/cider-nrepl                      | 0.59.0     | 0.62.2     |
+   | com.bhauman/rebel-readline             | 0.1.7      | 0.1.11     |
+   | com.clojure-goes-fast/clj-memory-meter | 0.4.0      | 0.5.0      |
+   | com.github.flow-storm/clojure          | 1.12.5     | 1.12.5-1   |
+   | com.github.flow-storm/flow-storm-dbg   | 4.5.9      | 4.7.0      |
+   | com.github.seancorfield/next.jdbc      | 1.3.1108   | 1.3.1118   |
+   | dev.weavejester/cljfmt                 | 0.16.4     | 0.16.5     |
+   | djblue/portal                          | 0.65.0     | 0.67.1     |
+   | io.github.seancorfield/deps-new        | v0.12.2    | v0.13.0    |
+   | refactor-nrepl/refactor-nrepl          | 3.13.0     | 3.14.0     |
+
+* 2026-06-02
+** Updated
+   - dev: update github actions to latest versions `make dependencies-update`
+   - aliases: update library versions using `make dependencies-update`
+
+   | :name                             | :current   | :latest    |
+   |-----------------------------------|------------|------------|
+   | com.github.flow-storm/clojure     | 1.12.4     | 1.12.5     |
+   | com.github.seancorfield/next.jdbc | 1.3.1093   | 1.3.1108   |
+   | djblue/portal                     | 0.64.1     | 0.65.0     |
+   | io.github.clj-holmes/clj-watson   | v6.0.1     | v6.1.0     |
+   | io.github.seancorfield/deps-new   | v0.11.1    | v0.12.2    |
+   | org.slf4j/slf4j-nop               | 2.0.17     | 2.0.18     |
+   | refactor-nrepl/refactor-nrepl     | 3.11.0     | 3.13.0     |
+   | slipset/deps-deploy               | 0.2.3      | 0.2.5      |
+
+
+* 2026-05-01
+** Added
+   - dev: ci workflow to create pr's for new library and action versions
+   - dev: update github actions to latest versions
+
+** Updated
+   - alias: update library name and version for cljfmt tool
+   - aliases: update library versions using `make dependencies-update`
+
+   | :name                                   | :current                                 | :latest                                  |
+   |-----------------------------------      |------------------------------------------|------------------------------------------|
+   | clojurians-zulip/feeds                  | 39c07aefe1903685d9d43492cda4ad2eb34cf51c | a7d1642b38732f79944862e14ff4786b9df9a25d |
+   | cider/cider-nrepl                       | 0.58.0                                   | 0.59.0                                   |
+   | com.bhauman/rebel-readline              | 0.1.5                                    | 0.1.7                                    |
+   | com.brunobonacci/mulog                  | 0.9.0                                    | 0.10.1                                   |
+   | com.github.flow-storm/clojure           | 1.12.3-1                                 | 1.12.4                                   |
+   | com.github.flow-storm/flow-storm-dbg    | 4.5.8                                    | 4.5.9                                    |
+   | com.github.seancorfield/next.jdbc       | 1.3.1070                                 | 1.3.1093                                 |
+   | dev.weavejester/cljfmt                  | 0.15.2                                   | 0.16.4                                   |
+   | djblue/portal                           | 0.61.0                                   | 0.64.1                                   |
+   | integrant/repl                          | 0.5.0                                    | 0.5.1                                    |
+   | io.github.nextjournal/clerk             | 0.18.1150                                | 0.18.1158                                |
+   | io.github.practicalli/project-templates | 2025-09-04                               | 2026-02-05                               |
+   | io.github.seancorfield/deps-new         | v0.10.1                                  | v0.11.1                                  |
+   | lambdaisland/kaocha-cljs                | 1.8.163                                  | 1.9.181                                  |
+   | nrepl/nrepl                             | 1.5.0                                    | 1.7.0                                    |
+   | org.clojure/spec-alpha2                 | eb94e46853d90153ba6dc72a4093719f38a90a4a | efbeb200b9594e265907c1d66ad4ffd9cd8c91cf |
+   | org.clojure/test.check                  | 1.1.2                                    | 1.1.3                                    |
+   | org.clojure/tools.deps.graph            | 1.1.90                                   | 1.2.98                                   |
+   | org.clojure/tools.namespace             | 1.5.0                                    | 1.5.1                                    |
+   | org.clojure/tools.trace                 | 0.8.0                                    | 0.9.0                                    |
+   | slipset/deps-deploy                     | 0.2.2                                    | 0.2.3                                    |
+
+   - dev: updated GitHub action versions in all workflows
+
+   | :file                                          | :name                     | :current   | :latest    |
+   |------------------------------------------------|---------------------------|------------|------------|
+   | .github/workflows/changelog-check.yaml         | actions/checkout          | v5         | v6         |
+   | .github/workflows/lint-review.yaml             | actions/checkout          | v5         | v6         |
+   | .github/workflows/megalinter.yaml              | actions/checkout          | v5         | v6         |
+   |                                                | actions/upload-artifact   | v4         | v5         |
+   | .github/workflows/quality-checks.yaml          | actions/checkout          | v5         | v6         |
+   |                                                | clj-kondo/clj-kondo       | 2026.01.19 | 2026.04.15 |
+   |                                                | DeLaGuardo/setup-clojure  | 13.4       | 13.5.2     |
+   |                                                | clj-kondo/clj-kondo       | 2025.09.22 | 2026.01.19 |
+   | .github/workflows/scheduled-version-check.yaml | actions/checkout          | v5         | v6         |
+   | .github/workflows/renovate.yaml                | renovatebot/github-action | v44.0.5    | v46.1.12   |
+
+
+* 2025-10-16
+** Updated
+   - dev: update github actions to latest versions
+   - aliases: update library versions using `make dependencies-update`
+
+   | :name                                | :current                                 | :latest                                  |
+   |--------------------------------------|------------------------------------------|------------------------------------------|
+   | cider/cider-nrepl                    | 0.57.0                                   | 0.58.0                                   |
+   | clojurians-zulip/feeds               | d7e9deaec0b492998e20dee7735e0ad31d83e246 | 39c07aefe1903685d9d43492cda4ad2eb34cf51c |
+   | com.github.flow-storm/clojure        | 1.12.2                                   | 1.12.3-1                                 |
+   | com.github.flow-storm/flow-storm-dbg | 4.5.3                                    | 4.5.8                                    |
+   | com.github.seancorfield/next.jdbc    | 1.3.1048                                 | 1.3.1070                                 |
+   | com.h2database/h2                    | 2.3.232                                  | 2.4.240                                  |
+   | integrant/repl                       | 0.4.0                                    | 0.5.0                                    |
+   | lambdaisland/kaocha-cljs             | 1.5.154                                  | 1.8.163                                  |
+   | nrepl/nrepl                          | 1.4.0                                    | 1.5.0                                    |
+
+* 2025-09-03
+** Added
+   - aliases: `update/dependency-versions` automatically updates everything to new versions
+   - dev: `dependencies-update` & `dependencies-outdated` make tasks
+
+** Updated
+   - dev: update GitHub actions versions for all workflows
+
+   | :file                                             | :name                                | :current   | :latest    |
+   |---------------------------------------------------|--------------------------------------|------------|------------|
+   | .github/workflows/changelog-check.yaml            | actions/checkout                     | v4         | v5         |
+   | .github/workflows/lint-review.yaml                | actions/checkout                     | v4         | v5         |
+   |                                                   | nnichols/clojure-lint-action         | v4         | v6         |
+   | .github/workflows/megalinter.yaml                 | actions/checkout                     | v4         | v5         |
+   | .github/workflows/quality-checks.yaml             | actions/checkout                     | v4         | v5         |
+   |                                                   | clj-kondo/clj-kondo                  | 2025.06.05 | 2025.07.28 |
+   | .github/workflows/scheduled-version-check.yaml    | actions/checkout                     | v4         | v5         |
+
+
+   - aliases: practicalli project template release 2025-09-04
+   - aliases: update library versions using `make dependencies-update`
+
+   | :name                                | :current   | :latest    |
+   |--------------------------------------|------------|------------|
+   | com.github.flow-storm/clojure        | 1.12.1     | 1.12.2     |
+   | com.github.flow-storm/flow-storm-dbg | 4.4.6      | 4.5.3      |
+   | djblue/portal                        | 0.59.1     | 0.61.0     |
+   | io.github.nextjournal/clerk          | 0.17.1102  | 0.18.1150  |
+   | io.github.seancorfield/deps-new      | v0.9.0     | v0.10.1    |
+   | nrepl/nrepl                          | 1.3.1      | 1.4.0      |
+   | ring/ring-mock                       | 0.6.1      | 0.6.2      |
+
+* 2025-07-01
+** Updated
+   - dev: cljstyle & clj-kondo updates in quality-checks
+   - aliases: update library versions using `make outdated`
+   | :name                                | :current | :latest  |
+   |--------------------------------------|----------|----------|
+   | cider/cider-nrepl                    | 0.56.0   | 0.57.0   |
+   | com.github.flow-storm/flow-storm-dbg | 4.4.4    | 4.4.6    |
+   | com.github.seancorfield/next.jdbc    | 1.3.1002 | 1.3.1048 |
+   | io.github.seancorfield/deps-new      | v0.8.1   | v0.9.0   |
 
 * 2025-06-03
 ** Updated
